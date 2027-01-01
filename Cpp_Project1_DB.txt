@@ -1,0 +1,199 @@
+========== GROUP HUB DATA ==========
+Last saved: 2026-12-28 22:07:00
+Group name: CPP Project 1
+
+[MEMBERS]
+Member count: 5
+Member record: 1
+Name: Member1
+Password: 1234
+Wallet balance: 1420.50
+Active: 1
+Member record: 2
+Name: Member2
+Password: 1234
+Wallet balance: 685.00
+Active: 1
+Member record: 3
+Name: Member3
+Password: 1234
+Wallet balance: 310.75
+Active: 1
+Member record: 4
+Name: Member4
+Password: 1234
+Wallet balance: 940.00
+Active: 1
+Member record: 5
+Name: Member5
+Password: 1234
+Wallet balance: 125.25
+Active: 1
+
+[TASKS]
+Task count: 12
+Task record: 1
+Title: Finalize slide deck for client demo
+Date: 2026-12-30
+Owner number: 1
+Public: 1
+Completed: 1
+Task record: 2
+Title: Audit C++ file parser edge cases
+Date: 2026-12-29
+Owner number: 2
+Public: 0
+Completed: 0
+Task record: 3
+Title: Prepare database migration checklist
+Date: 2026-12-31
+Owner number: 3
+Public: 1
+Completed: 0
+Task record: 4
+Title: Reconcile travel receipts and invoices
+Date: 2026-12-30
+Owner number: 4
+Public: 0
+Completed: 1
+Task record: 5
+Title: Write unit tests for wallet transfers
+Date: 2027-01-03
+Owner number: 5
+Public: 0
+Completed: 0
+Task record: 6
+Title: Confirm venue booking and projector
+Date: 2027-01-04
+Owner number: 1
+Public: 1
+Completed: 0
+Task record: 7
+Title: Benchmark release build without -pg
+Date: 2026-12-31
+Owner number: 2
+Public: 1
+Completed: 1
+Task record: 8
+Title: Draft onboarding FAQ for new recruits
+Date: 2027-01-06
+Owner number: 3
+Public: 0
+Completed: 0
+Task record: 9
+Title: Order team lunch and snacks
+Date: 2027-01-04
+Owner number: 4
+Public: 1
+Completed: 0
+Task record: 10
+Title: Backup Cpp_Project1_DB.txt before freeze
+Date: 2027-01-08
+Owner number: 5
+Public: 1
+Completed: 0
+Task record: 11
+Title: Send release notes to stakeholders
+Date: 2027-01-05
+Owner number: 1
+Public: 1
+Completed: 1
+Task record: 12
+Title: Review QA sign-off checklist
+Date: 2027-01-10
+Owner number: 1
+Public: 1
+Completed: 0
+
+[CALENDAR EVENTS]
+Event count: 6
+Event record: 1
+Event name: Sprint Sync
+Date: 2026-12-30
+Details: Daily standup and demo dry run
+Event record: 2
+Event name: Build & QA Check
+Date: 2026-12-31
+Details: Verify clean compile and task completion states
+Event record: 3
+Event name: Client Workshop
+Date: 2027-01-04
+Details: Live walkthrough and Q&A session
+Event record: 4
+Event name: Budget Review
+Date: 2027-01-05
+Details: Check wallet balances and reimbursement claims
+Event record: 5
+Event name: Code Freeze
+Date: 2027-01-08
+Details: Lock feature branches for v1.0
+Event record: 6
+Event name: Retrospective
+Date: 2027-01-10
+Details: Lessons learned and next sprint planning
+
+[GROUP NOTES]
+Note count: 6
+Note: All test accounts use password 1234.
+Author number: 1
+Note: Filter calendar on 2027-01-04 to verify multiple public tasks plus Client Workshop.
+Author number: 2
+Note: Keep dates strictly YYYY-MM-DD so date filtering matches.
+Author number: 3
+Note: Internal transfers should keep total group money unchanged.
+Author number: 4
+Note: Remember to test invalid password and non-existent user login messages.
+Author number: 5
+Note: Exit via option 3 after adding items so saveData() flushes changes.
+Author number: 1
+
+[WALLET TRANSACTIONS]
+Transaction count: 8
+Transaction record: 1
+Date and time: 2026-12-20 10:15:00
+Type: Outside deposit
+From: Outside
+To: Member1
+Amount: 2000.00
+Transaction record: 2
+Date and time: 2026-12-21 14:05:00
+Type: Outside deposit
+From: Outside
+To: Member4
+Amount: 1200.00
+Transaction record: 3
+Date and time: 2026-12-22 09:30:00
+Type: Internal transfer
+From: Member1
+To: Member2
+Amount: 450.00
+Transaction record: 4
+Date and time: 2026-12-23 16:45:00
+Type: Internal transfer
+From: Member1
+To: Member3
+Amount: 250.00
+Transaction record: 5
+Date and time: 2026-12-24 12:10:00
+Type: Outside spending
+From: Member4
+To: Outside
+Amount: 260.00
+Transaction record: 6
+Date and time: 2026-12-25 18:20:00
+Type: Internal transfer
+From: Member2
+To: Member5
+Amount: 150.00
+Transaction record: 7
+Date and time: 2026-12-26 11:00:00
+Type: Outside deposit
+From: Outside
+To: Member3
+Amount: 100.00
+Transaction record: 8
+Date and time: 2026-12-27 17:50:00
+Type: Outside spending
+From: Member1
+To: Outside
+Amount: 129.50
