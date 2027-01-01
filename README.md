@@ -1,4 +1,4 @@
-# Cpp-Group-tasks-finance-utility-app
+# READ THIS BELOW: Cpp-Group-tasks-finance-utility-app
 This app is in c++, which explores few concepts of programing and uses them in the app.
 This respi contains: 
 1. C++ code to view or to run in compiler
